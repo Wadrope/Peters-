@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="Peters Timepiece — premium watches in Kenya.">
+<title>Peters Timepiece | Premium Watches</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config={theme:{extend:{colors:{ink:"#0B0D0E",ivory:"#F7F4EE",bronze:"#B88A44",sage:"#1D302B"},fontFamily:{sans:["Inter","ui-sans-serif","system-ui"],display:["Playfair Display","Georgia","serif"]}}}}
+</script>
+<style>
+html{scroll-behavior:smooth}body{background:#F7F4EE;color:#0B0D0E}.safe-bottom{padding-bottom:env(safe-area-inset-bottom)}
+.reveal{opacity:0;transform:translateY(20px);transition:.65s ease}.reveal.visible{opacity:1;transform:none}
+.product-card img{transition:transform .55s cubic-bezier(.2,.7,.2,1)}.product-card:hover img{transform:scale(1.05)}
+.modal{opacity:0;visibility:hidden;transition:.2s}.modal.open{opacity:1;visibility:visible}
+.drawer{transform:translateX(100%);transition:transform .28s ease}.drawer.open{transform:none}
+.shine{position:relative;overflow:hidden}.shine:after{content:"";position:absolute;inset:0;transform:translateX(-120%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.25),transparent);transition:.7s}.shine:hover:after{transform:translateX(120%)}
+@media(max-width:640px){.hero-title{font-size:3.3rem}.mobile-nav{display:flex}.desktop-nav{display:none}}
+</style>
+</head>
+<body class="font-sans">
+
+<header class="fixed top-0 z-50 w-full border-b border-black/10 bg-ivory/90 backdrop-blur-xl">
+<nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+<a href="#" class="font-display text-[1.25rem] font-semibold tracking-wide sm:text-2xl">PETERS TIMEPIECE</a>
+<div class="desktop-nav hidden items-center gap-7 text-sm font-medium md:flex">
+<a href="#shop" class="hover:text-bronze">Shop</a><a href="#collections" class="hover:text-bronze">Collections</a><a href="#finder" class="hover:text-bronze">Watch Finder</a><a href="#story" class="hover:text-bronze">Our Story</a>
+</div>
+<div class="flex items-center gap-2 sm:gap-4">
+<button id="searchBtn" class="hidden text-xl sm:block" aria-label="Search">⌕</button>
+<button id="wishlistBtn" class="hidden text-xl sm:block" aria-label="Wishlist">♡</button>
+<button id="cartBtn" class="relative text-lg" aria-label="Cart">🛒<span id="cartCount" class="absolute -right-2 -top-2 hidden h-5 w-5 rounded-full bg-ink text-[10px] leading-5 text-white">0</span></button>
+<button id="menuBtn" class="text-xl md:hidden" aria-label="Menu">☰</button>
+</div>
+</nav>
+<div id="mobileMenu" class="hidden border-t border-black/10 bg-ivory px-5 py-5 md:hidden">
+<div class="flex flex-col gap-5 text-sm font-medium"><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#finder">Watch Finder</a><a href="#story">Our Story</a></div>
+</div>
+</header>
+
+<main>
+<section class="relative min-h-[92svh] overflow-hidden bg-ink text-white">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_72%_45%,rgba(184,138,68,.23),transparent_34%)]"></div>
+<div class="relative mx-auto grid min-h-[92svh] max-w-7xl items-center gap-8 px-5 pb-12 pt-28 sm:px-8 lg:grid-cols-2 lg:px-8">
+<div class="reveal max-w-2xl">
+<p class="mb-4 text-[10px] font-semibold uppercase tracking-[.32em] text-bronze sm:text-xs">Curated timepieces • Kenya</p>
+<h1 class="hero-title font-display text-5xl leading-[1.02] sm:text-6xl lg:text-8xl">Time,<br><span class="text-bronze">redefined.</span></h1>
+<p class="mt-6 max-w-lg text-sm leading-6 text-white/65 sm:text-lg sm:leading-7">Discover distinctive watches selected for modern Kenyan lifestyles — from everyday classics to statement pieces.</p>
+<div class="mt-7 flex flex-col gap-3 xs:flex-row sm:flex-row"><a href="#shop" class="shine rounded-full bg-white px-6 py-3 text-center text-sm font-semibold text-ink">Shop watches</a><a href="#finder" class="rounded-full border border-white/25 px-6 py-3 text-center text-sm font-semibold hover:bg-white/10">Find my watch</a></div>
+<div class="mt-9 grid max-w-xl grid-cols-3 gap-3 border-t border-white/15 pt-5 text-[10px] text-white/60 sm:text-xs"><div><strong class="block text-white">100%</strong> Genuine</div><div><strong class="block text-white">M-PESA</strong> Secure checkout</div><div><strong class="block text-white">Kenya-wide</strong> Delivery</div></div>
+</div>
+<div class="reveal flex justify-center lg:justify-end"><img class="relative max-h-[520px] w-full max-w-md rounded-3xl object-cover opacity-95 shadow-2xl sm:max-h-[620px]" src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=1000&q=85" alt="Luxury watch"></div>
+</div>
+</section>
+
+<section id="collections" class="mx-auto max-w-7xl px-5 py-14 sm:py-20 lg:px-8">
+<div class="reveal flex items-end justify-between"><div><p class="text-[10px] font-semibold uppercase tracking-[.25em] text-bronze sm:text-xs">Explore</p><h2 class="mt-2 font-display text-3xl sm:text-5xl">Shop by collection</h2></div><a href="#shop" class="hidden text-sm font-semibold underline underline-offset-4 sm:block">View all</a></div>
+<div class="mt-8 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+<a class="shine reveal group relative min-h-56 overflow-hidden rounded-2xl bg-ink text-white sm:min-h-72" href="#shop"><img class="absolute inset-0 h-full w-full object-cover opacity-70 transition duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=700&q=80" alt=""><div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div><div class="absolute bottom-4 left-4 sm:bottom-6 sm:left-6"><p class="text-[9px] uppercase tracking-widest text-white/60">01</p><h3 class="font-display text-xl sm:text-2xl">Everyday</h3></div></a>
+<a class="shine reveal group relative min-h-56 overflow-hidden rounded-2xl bg-ink text-white sm:min-h-72" href="#shop"><img class="absolute inset-0 h-full w-full object-cover opacity-70 transition duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1533139502658-0198f920d8e8?auto=format&fit=crop&w=700&q=80" alt=""><div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div><div class="absolute bottom-4 left-4 sm:bottom-6 sm:left-6"><p class="text-[9px] uppercase tracking-widest text-white/60">02</p><h3 class="font-display text-xl sm:text-2xl">Classic</h3></div></a>
+<a class="shine reveal group relative min-h-56 overflow-hidden rounded-2xl bg-ink text-white sm:min-h-72" href="#shop"><img class="absolute inset-0 h-full w-full object-cover opacity-70 transition duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=700&q=80" alt=""><div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div><div class="absolute bottom-4 left-4 sm:bottom-6 sm:left-6"><p class="text-[9px] uppercase tracking-widest text-white/60">03</p><h3 class="font-display text-xl sm:text-2xl">Sport</h3></div></a>
+<a class="shine reveal group relative min-h-56 overflow-hidden rounded-2xl bg-ink text-white sm:min-h-72" href="#shop"><img class="absolute inset-0 h-full w-full object-cover opacity-70 transition duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=80" alt=""><div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div><div class="absolute bottom-4 left-4 sm:bottom-6 sm:left-6"><p class="text-[9px] uppercase tracking-widest text-white/60">04</p><h3 class="font-display text-xl sm:text-2xl">Statement</h3></div></a>
+</div>
+</section>
+
+<section id="shop" class="bg-white px-5 py-14 sm:py-20 lg:px-8">
+<div class="mx-auto max-w-7xl">
+<div class="reveal flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between"><div><p class="text-[10px] font-semibold uppercase tracking-[.25em] text-bronze sm:text-xs">The edit</p><h2 class="mt-2 font-display text-3xl sm:text-5xl">Trending now</h2></div>
+<div class="flex gap-2 overflow-x-auto pb-1 text-xs sm:text-sm"><button class="filter rounded-full bg-ink px-4 py-2 text-white" data-filter="All">All</button><button class="filter rounded-full border border-black/10 px-4 py-2" data-filter="Men">Men</button><button class="filter rounded-full border border-black/10 px-4 py-2" data-filter="Women">Women</button><button class="filter rounded-full border border-black/10 px-4 py-2" data-filter="Automatic">Automatic</button></div></div>
+<div class="mt-8 flex gap-2 sm:hidden"><button id="openSearch" class="flex-1 rounded-xl border border-black/10 px-4 py-3 text-left text-sm text-black/50">🔎 Search watches</button><button id="openFilter" class="rounded-xl border border-black/10 px-4 py-3 text-sm">Filter</button></div>
+<div id="productGrid" class="mt-8 grid grid-cols-2 gap-x-3 gap-y-8 sm:grid-cols-3 sm:gap-5 lg:grid-cols-4"></div>
+</div>
+</section>
+
+<section id="finder" class="bg-sage px-5 py-14 text-white sm:py-20 lg:px-8">
+<div class="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-2"><div class="reveal"><p class="text-[10px] font-semibold uppercase tracking-[.25em] text-bronze sm:text-xs">Personal shopping</p><h2 class="mt-3 font-display text-4xl sm:text-6xl">Find your watch in 60 seconds.</h2><p class="mt-5 max-w-xl text-sm leading-7 text-white/65 sm:text-base">Tell us your budget and style. We'll narrow the choices into a short list that fits you.</p></div>
+<div class="reveal rounded-3xl bg-white p-5 text-ink sm:p-8"><p class="text-sm font-semibold">Quick Watch Finder</p><div class="mt-5 grid gap-4"><label class="text-sm">Budget<select class="finder-input mt-2 w-full rounded-xl border border-black/10 bg-white px-4 py-3"><option>Under KES 10,000</option><option>KES 10,000 – 25,000</option><option>KES 25,000 – 50,000</option><option>KES 50,000+</option></select></label><label class="text-sm">Style<select class="finder-input mt-2 w-full rounded-xl border border-black/10 bg-white px-4 py-3"><option>Classic</option><option>Minimal</option><option>Sport</option><option>Luxury</option></select></label><label class="text-sm">Use<select class="finder-input mt-2 w-full rounded-xl border border-black/10 bg-white px-4 py-3"><option>Everyday</option><option>Office</option><option>Occasion</option><option>Gift</option></select></label><button id="findBtn" class="mt-1 rounded-xl bg-ink px-5 py-3 font-semibold text-white">Show my matches →</button></div></div></div>
+</section>
+
+<section id="story" class="mx-auto max-w-7xl px-5 py-14 sm:py-20 lg:px-8"><div class="reveal mx-auto max-w-3xl text-center"><p class="text-[10px] font-semibold uppercase tracking-[.25em] text-bronze sm:text-xs">Why Peters Timepiece</p><h2 class="mt-3 font-display text-3xl sm:text-5xl">A better way to buy a watch.</h2><p class="mt-5 text-sm leading-7 text-black/60 sm:text-base">Curated products, clear pricing, secure M-PESA payments and a shopping experience designed for Kenya.</p></div><div class="mt-10 grid gap-3 sm:grid-cols-3 sm:gap-4"><div class="reveal rounded-3xl border border-black/10 p-6"><div class="text-2xl">✦</div><h3 class="mt-4 font-semibold">Curated</h3><p class="mt-2 text-sm leading-6 text-black/55">Fewer, better products instead of an overwhelming catalogue.</p></div><div class="reveal rounded-3xl border border-black/10 p-6"><div class="text-2xl">◈</div><h3 class="mt-4 font-semibold">Trusted</h3><p class="mt-2 text-sm leading-6 text-black/55">Authenticity, warranty and transparent delivery information.</p></div><div class="reveal rounded-3xl border border-black/10 p-6"><div class="text-2xl">↗</div><h3 class="mt-4 font-semibold">Simple</h3><p class="mt-2 text-sm leading-6 text-black/55">Fast browsing and a checkout built around M-PESA and mobile users.</p></div></div></section>
+</main>
+
+<footer class="bg-ink px-5 py-10 text-white sm:py-12 lg:px-8"><div class="mx-auto flex max-w-7xl flex-col gap-6 sm:flex-row sm:items-center sm:justify-between"><div><p class="font-display text-xl sm:text-2xl">PETERS TIMEPIECE</p><p class="mt-2 text-xs text-white/50">Premium timepieces, made personal.</p></div><div class="text-xs text-white/50">© 2026 Peters Timepiece Kenya.</div></div></footer>
+
+<!-- CART DRAWER -->
+<div id="cartOverlay" class="modal fixed inset-0 z-[70] bg-black/40"></div>
+<aside id="cartDrawer" class="drawer fixed right-0 top-0 z-[80] flex h-full w-full max-w-md flex-col bg-ivory shadow-2xl">
+<div class="flex items-center justify-between border-b border-black/10 p-5"><h2 class="font-display text-2xl">Your cart</h2><button id="closeCart" class="text-2xl">×</button></div>
+<div id="cartItems" class="flex-1 overflow-y-auto p-5"></div>
+<div class="border-t border-black/10 p-5 safe-bottom"><div class="flex justify-between text-sm"><span>Subtotal</span><strong id="cartTotal">KES 0</strong></div><button id="checkoutBtn" class="mt-4 w-full rounded-xl bg-ink px-5 py-4 font-semibold text-white disabled:opacity-40" disabled>Checkout with M-PESA</button><p class="mt-3 text-center text-[11px] text-black/45">You will enter your Safaricom number and receive an STK Push on your phone.</p></div>
+</aside>
+
+<!-- CHECKOUT MODAL -->
+<div id="checkoutModal" class="modal fixed inset-0 z-[90] flex items-end justify-center bg-black/50 p-0 sm:items-center sm:p-5">
+<div class="max-h-[92svh] w-full max-w-lg overflow-y-auto rounded-t-3xl bg-ivory p-5 sm:rounded-3xl sm:p-7">
+<div class="flex items-center justify-between"><div><p class="text-xs uppercase tracking-widest text-bronze">Secure checkout</p><h2 class="font-display text-3xl">Pay with M-PESA</h2></div><button id="closeCheckout" class="text-2xl">×</button></div>
+<div class="mt-6 rounded-2xl bg-white p-4"><div class="flex justify-between text-sm"><span>Order total</span><strong id="checkoutTotal">KES 0</strong></div></div>
+<form id="checkoutForm" class="mt-5 grid gap-4">
+<label class="text-sm">Full name<input required name="name" class="mt-2 w-full rounded-xl border border-black/10 bg-white px-4 py-3" placeholder="Your full name"></label>
+<label class="text-sm">Safaricom M-PESA number<input required name="phone" inputmode="tel" autocomplete="tel" class="mt-2 w-full rounded-xl border border-black/10 bg-white px-4 py-3" placeholder="07XX XXX XXX"><span class="mt-1 block text-xs text-black/45">Use a Safaricom number, e.g. 0712345678.</span></label>
+<label class="text-sm">Delivery location<input required name="location" class="mt-2 w-full rounded-xl border border-black/10 bg-white px-4 py-3" placeholder="e.g. Westlands, Nairobi"></label>
+<button id="payBtn" class="mt-2 rounded-xl bg-ink px-5 py-4 font-semibold text-white">Send M-PESA prompt</button>
+</form>
+<div id="paymentStatus" class="mt-4 hidden rounded-2xl p-4 text-sm"></div>
+<p class="mt-5 text-center text-[11px] text-black/45">For live STK Push payments, the site must be connected to a secure backend with your M-PESA Daraja credentials.</p>
+</div></div>
+
+<div id="toast" class="pointer-events-none fixed bottom-5 left-1/2 z-[100] -translate-x-1/2 translate-y-5 rounded-full bg-ink px-5 py-3 text-sm text-white opacity-0 shadow-2xl transition-all">Added to cart</div>
+
+<!-- MOBILE BOTTOM NAV -->
+<nav class="mobile-nav safe-bottom fixed bottom-0 left-0 right-0 z-50 grid grid-cols-4 border-t border-black/10 bg-ivory/95 py-2 backdrop-blur md:hidden">
+<a href="#" class="flex flex-col items-center gap-1 text-[10px]">⌂<span>Home</span></a><a href="#shop" class="flex flex-col items-center gap-1 text-[10px]">⌚<span>Shop</span></a><button id="bottomCart" class="flex flex-col items-center gap-1 text-[10px]">🛒<span>Cart</span></button><a href="#finder" class="flex flex-col items-center gap-1 text-[10px]">✦<span>Finder</span></a>
+</nav>
+
+<script>
+const products=[
+{name:"Aurelius Classic",price:18500,category:"Classic",image:"https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=700&q=80"},
+{name:"Noir Automatic",price:32500,category:"Automatic",image:"https://images.unsplash.com/photo-1533139502658-0198f920d8e8?auto=format&fit=crop&w=700&q=80"},
+{name:"Atlas Chronograph",price:24900,category:"Sport",image:"https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=700&q=80"},
+{name:"Luna Silver",price:15900,category:"Women",image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=80"},
+{name:"Heritage Gold",price:42500,category:"Luxury",image:"https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=700&q=80"},
+{name:"Meridian Steel",price:21500,category:"Everyday",image:"https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=700&q=80"},
+{name:"Eclipse Black",price:28900,category:"Men",image:"https://images.unsplash.com/photo-1526045431048-f857369baa09?auto=format&fit=crop&w=700&q=80"},
+{name:"Sierra Green",price:36900,category:"Statement",image:"https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=700&q=80"}];
+let cart=JSON.parse(localStorage.getItem("petersCart")||"[]"), activeFilter="All";
+const money=n=>new Intl.NumberFormat("en-KE",{style:"currency",currency:"KES",maximumFractionDigits:0}).format(n);
+const $=id=>document.getElementById(id);
+
+function save(){localStorage.setItem("petersCart",JSON.stringify(cart));}
+function renderProducts(){
+ const list=activeFilter==="All"?products:products.filter(p=>p.category===activeFilter||p.category=== (activeFilter==="Men"?"Men":"__"));
+ $("productGrid").innerHTML=list.map((p,i)=>{
+  const idx=products.indexOf(p);
+  return `<article class="product-card reveal group">
+  <div class="shine relative aspect-square overflow-hidden rounded-2xl bg-ivory">
+  <button onclick="wishlist(${idx})" class="absolute right-2 top-2 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-white/90 text-lg shadow">♡</button>
+  <img src="${p.image}" alt="${p.name}" loading="lazy" class="h-full w-full object-cover">
+  <button onclick="addToCart(${idx})" class="absolute bottom-2 left-2 right-2 hidden rounded-xl bg-ink px-3 py-3 text-xs font-semibold text-white sm:block">Add to cart</button>
+  </div><div class="pt-3"><p class="text-[9px] uppercase tracking-widest text-black/45">${p.category}</p><h3 class="mt-1 text-sm font-medium sm:text-base">${p.name}</h3><p class="mt-1 text-sm font-semibold">${money(p.price)}</p><button onclick="addToCart(${idx})" class="mt-2 w-full rounded-lg border border-black/10 py-2 text-xs sm:hidden">Add to cart</button></div></article>`;
+ }).join(""); observe();
+}
+function renderCart(){
+ $("cartCount").textContent=cart.reduce((a,x)=>a+x.qty,0); $("cartCount").classList.toggle("hidden",!cart.length);
+ $("cartItems").innerHTML=cart.length?cart.map((x,i)=>`<div class="flex gap-3 border-b border-black/10 py-4"><img src="${x.image}" class="h-20 w-20 rounded-xl object-cover"><div class="min-w-0 flex-1"><div class="flex justify-between gap-2"><h3 class="text-sm font-medium">${x.name}</h3><button onclick="removeItem(${i})">×</button></div><p class="mt-1 text-xs text-black/50">${money(x.price)}</p><div class="mt-3 flex items-center gap-3"><button onclick="changeQty(${i},-1)" class="h-7 w-7 rounded-full border">−</button><span class="text-sm">${x.qty}</span><button onclick="changeQty(${i},1)" class="h-7 w-7 rounded-full border">+</button></div></div></div>`).join(""):"<div class='py-20 text-center text-sm text-black/45'>Your cart is empty.</div>";
+ const total=cart.reduce((a,x)=>a+x.price*x.qty,0); $("cartTotal").textContent=money(total); $("checkoutTotal").textContent=money(total); $("checkoutBtn").disabled=!cart.length;
+}
+function addToCart(i){const p=products[i], found=cart.find(x=>x.name===p.name);found?found.qty++:cart.push({...p,qty:1});save();renderCart();openCart();toast("Added to cart");}
+function changeQty(i,d){cart[i].qty+=d;if(cart[i].qty<=0)cart.splice(i,1);save();renderCart();}
+function removeItem(i){cart.splice(i,1);save();renderCart();}
+function wishlist(i){toast(products[i].name+" saved to wishlist");}
+function toast(msg){$("toast").textContent=msg;$("toast").classList.remove("opacity-0","translate-y-5");setTimeout(()=>$("toast").classList.add("opacity-0","translate-y-5"),1500)}
+function openCart(){$("cartDrawer").classList.add("open");$("cartOverlay").classList.add("open");}
+function closeCart(){$("cartDrawer").classList.remove("open");$("cartOverlay").classList.remove("open");}
+function observe(){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");o.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll(".reveal:not(.visible)").forEach(x=>o.observe(x));}
+
+$("cartBtn").onclick=openCart;$("bottomCart").onclick=openCart;$("closeCart").onclick=closeCart;$("cartOverlay").onclick=closeCart;
+$("checkoutBtn").onclick=()=>{$("checkoutModal").classList.add("open");};
+$("closeCheckout").onclick=()=>{$("checkoutModal").classList.remove("open");};
+$("menuBtn").onclick=()=>$("mobileMenu").classList.toggle("hidden");
+document.querySelectorAll("#mobileMenu a").forEach(a=>a.onclick=()=> $("mobileMenu").classList.add("hidden"));
+document.querySelectorAll(".filter").forEach(b=>b.onclick=()=>{activeFilter=b.dataset.filter;document.querySelectorAll(".filter").forEach(x=>x.classList.remove("bg-ink","text-white"));b.classList.add("bg-ink","text-white");renderProducts();});
+$("findBtn").onclick=()=>{toast("Your recommendations are ready");document.querySelector("#shop").scrollIntoView({behavior:"smooth"});};
+$("checkoutForm").onsubmit=async e=>{
+ e.preventDefault(); const btn=$("payBtn"), status=$("paymentStatus"), fd=new FormData(e.target);
+ const phone=fd.get("phone").replace(/\\s+/g,"");
+ if(!/^(?:254|0|\\+254)7\\d{8}$/.test(phone)){status.className="mt-4 rounded-2xl bg-red-50 p-4 text-sm text-red-700";status.textContent="Please enter a valid Safaricom number, e.g. 0712345678.";status.classList.remove("hidden");return}
+ btn.disabled=true;btn.textContent="Sending M-PESA prompt…";status.classList.add("hidden");
+ const payload={name:fd.get("name"),phone,location:fd.get("location"),items:cart,total:cart.reduce((a,x)=>a+x.price*x.qty,0)};
+ try{
+   const res=await fetch("/api/mpesa/stkpush",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
+   const data=await res.json();
+   status.classList.remove("hidden");
+   if(data.success){status.className="mt-4 rounded-2xl bg-green-50 p-4 text-sm text-green-700";status.textContent="M-PESA prompt sent. Check your phone and enter your PIN to complete payment.";cart=[];save();renderCart();}
+   else {status.className="mt-4 rounded-2xl bg-red-50 p-4 text-sm text-red-700";status.textContent=data.message||"We could not start the M-PESA payment. Please try again.";}
+ }catch(err){status.classList.remove("hidden");status.className="mt-4 rounded-2xl bg-amber-50 p-4 text-sm text-amber-800";status.textContent="The website is ready for M-PESA, but the payment server is not connected yet. Add the Daraja credentials in .env and run the server."; }
+ btn.disabled=false;btn.textContent="Send M-PESA prompt";
+};
+renderProducts();renderCart();observe();
+</script>
+</body>
+</html>
